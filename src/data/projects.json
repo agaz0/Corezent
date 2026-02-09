@@ -1,0 +1,42 @@
+﻿[
+  {
+    "slug": "northwind-core",
+    "title": "Northwind Core Platform",
+    "category": "SaaS",
+    "summary": "Rebuilt the client onboarding and billing stack for a global SaaS provider.",
+    "description": "We consolidated three legacy systems into a unified platform that now scales across regions. The new experience reduced onboarding time dramatically while keeping compliance intact.",
+    "impact": "Onboarding time down 43%, support tickets down 31% within two quarters.",
+    "techStack": ["Next.js", "Node.js", "MongoDB", "Stripe", "Terraform"],
+    "image": "/images/project-northwind.jpg"
+  },
+  {
+    "slug": "atlas-finance",
+    "title": "Atlas Finance Experience",
+    "category": "Fintech",
+    "summary": "Secure client portal with real-time reporting and permissions.",
+    "description": "Built a secure, role-based reporting portal with real-time alerts and audit trails. The system integrates with multiple banking providers and internal data pipelines.",
+    "impact": "Reduced manual reporting time by 60% and improved client retention.",
+    "techStack": ["React", "Node.js", "MongoDB", "Kubernetes"],
+    "image": "/images/project-atlas.jpg"
+  },
+  {
+    "slug": "pulse-health",
+    "title": "Pulse Health Hub",
+    "category": "HealthTech",
+    "summary": "Patient engagement platform with personalized care plans.",
+    "description": "Delivered a modular patient portal that integrates scheduling, care plans, and secure messaging. The UX is tuned for accessibility and low-friction follow-up.",
+    "impact": "Care plan adherence rose by 22% and NPS increased.",
+    "techStack": ["Next.js", "Node.js", "MongoDB", "Twilio"],
+    "image": "/images/project-pulse.jpg"
+  },
+  {
+    "slug": "lumen-logistics",
+    "title": "Lumen Logistics Control",
+    "category": "Logistics",
+    "summary": "Command center dashboard for multi-warehouse operations.",
+    "description": "Designed a real-time command dashboard for operational planning, integrating IoT feeds and forecasting tools.",
+    "impact": "Cut fulfillment delays by 18% across six facilities.",
+    "techStack": ["React", "Node.js", "MongoDB", "Kafka"],
+    "image": "/images/project-lumen.jpg"
+  }
+]

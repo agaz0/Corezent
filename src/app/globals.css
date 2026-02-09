@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --cm-bg: 248 250 252;
+  --cm-fg: 15 23 42;
+  --cm-muted: 100 116 139;
+  --cm-card: 255 255 255;
+  --cm-border: 226 232 240;
+  --cm-accent: 59 130 246;
+  --cm-accent-2: 14 165 233;
+}
+
+.dark {
+  --cm-bg: 2 6 23;
+  --cm-fg: 226 232 240;
+  --cm-muted: 148 163 184;
+  --cm-card: 15 23 42;
+  --cm-border: 30 41 59;
+  --cm-accent: 59 130 246;
+  --cm-accent-2: 16 185 129;
+}
+
+* {
+  border-color: rgb(var(--cm-border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: rgb(var(--cm-bg));
+  color: rgb(var(--cm-fg));
+  font-family: var(--font-inter), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+@layer components {
+  .cm-container {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+
+  .section-title {
+    @apply text-3xl font-semibold tracking-tight md:text-4xl;
+    color: rgb(var(--cm-fg));
+  }
+
+  .section-subtitle {
+    @apply text-base md:text-lg;
+    color: rgb(var(--cm-muted));
+  }
+
+  .glass-card {
+    @apply rounded-3xl border backdrop-blur;
+    border-color: rgb(var(--cm-border));
+    background-color: rgba(var(--cm-card), 0.8);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+
+.ripple-btn {
+  @apply relative overflow-hidden rounded-full px-6 py-3 font-medium text-white transition;
+}
+
+.ripple-btn span {
+  @apply pointer-events-none absolute inset-0 z-0 scale-0 rounded-full bg-white/20 transition duration-500;
+}
+
+.ripple-btn:hover span {
+  @apply scale-150;
+}
+
+
+  
+}

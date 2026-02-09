@@ -1,0 +1,31 @@
+{
+  "name": "code-matrix-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.33.0",
+    "lucide-react": "^0.563.0",
+    "mongoose": "^9.1.6",
+    "next": "^14.2.35",
+    "next-themes": "^0.4.6",
+    "nodemailer": "^8.0.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "25.2.1",
+    "@types/nodemailer": "^7.0.9",
+    "@types/react": "19.2.13",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "typescript": "5.9.3"
+  }
+}

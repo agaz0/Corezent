@@ -1,0 +1,32 @@
+﻿[
+  {
+    "slug": "human-led-systems",
+    "title": "Why human-led systems still win",
+    "excerpt": "Automation is powerful, but it is the human layer that keeps products resilient.",
+    "content": "At Code Matrix, we believe AI is an accelerator, not a substitute. We pair automation with senior engineers who make the judgment calls that protect customers and the business.\n\nThe best systems are built with context. We invest time in discovery, align the right stakeholders, and design guardrails before we write code.",
+    "category": "Perspective",
+    "author": "Nadia Salim",
+    "readTime": "5 min read",
+    "publishedAt": "2025-11-20"
+  },
+  {
+    "slug": "enterprise-ux",
+    "title": "Designing enterprise UX that feels effortless",
+    "excerpt": "Enterprise tools can be fast, elegant, and secure when design works in tandem with engineering.",
+    "content": "We treat UX as infrastructure. Every workflow is mapped, tested, and refined with real operators.\n\nBy removing cognitive load and focusing on clarity, teams move faster and feel confident in the tools they use daily.",
+    "category": "Design",
+    "author": "Elliot Park",
+    "readTime": "6 min read",
+    "publishedAt": "2025-10-04"
+  },
+  {
+    "slug": "scalable-apis",
+    "title": "Scaling APIs without the chaos",
+    "excerpt": "A practical checklist for scaling API infrastructure without breaking production.",
+    "content": "Start with observability, then prioritize stability. Scaling should be intentional, not reactive.\n\nWe look for the smallest changes that unlock the biggest gains: queueing, caching, and data access patterns.",
+    "category": "Engineering",
+    "author": "Rohan Malik",
+    "readTime": "7 min read",
+    "publishedAt": "2025-09-12"
+  }
+]

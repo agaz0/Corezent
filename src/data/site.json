@@ -1,0 +1,107 @@
+﻿{
+  "name": "Code Matrix",
+  "tagline": "Human-crafted digital solutions for modern businesses.",
+  "nav": [
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Work", "href": "#portfolio" },
+    { "label": "Insights", "href": "#insights" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "badge": "Human-led development",
+    "headline": "Code Matrix — Human-crafted digital solutions for modern businesses.",
+    "subheadline": "We build resilient platforms, calm design systems, and software teams that feel like an extension of yours.",
+    "primaryCta": { "label": "Start a project", "href": "#contact" },
+    "secondaryCta": { "label": "View work", "href": "#portfolio" },
+    "highlights": [
+      "Enterprise-grade UX",
+      "Security-first delivery",
+      "Global engineering coverage"
+    ]
+  },
+  "about": {
+    "title": "About Code Matrix",
+    "description": "At Code Matrix, we believe technology should empower businesses to operate smarter, faster, and more efficiently. Our team of skilled professionals combines deep technical knowledge with strategic insight to deliver tailored solutions that align with each client’s goals. We focus on creating secure, future-ready digital ecosystems that enhance productivity, streamline operations, and unlock new opportunities in an increasingly digital world.",
+    "highlights": [
+      "Human-led delivery pods with clear accountability",
+      "Design-to-development handoff with no fidelity loss",
+      "Enterprise-grade security and performance baked in"
+    ]
+  },
+  "whyChoose": {
+    "title": "Why choose Code Matrix",
+    "description": "We run small, expert teams that stay close to the business. No handoffs, no guesswork, just aligned execution.",
+    "points": [
+      "Client-focused and solution-driven approach",
+      "Scalable and future-ready technology solutions",
+      "Strong commitment to quality and innovation",
+      "Transparent communication and reliable delivery",
+      "Long-term partnership mindset"
+    ]
+  },
+  "sections": {
+    "labels": {
+      "about": "About",
+      "services": "Services",
+      "technology": "Technology",
+      "portfolio": "Portfolio",
+      "insights": "Insights",
+      "contact": "Contact",
+      "why": "Why Code Matrix"
+    },
+    "services": {
+      "title": "Engineering that scales",
+      "subtitle": "Full-cycle product teams covering discovery, delivery, and support."
+    },
+    "technology": {
+      "title": "Stack engineered for endurance",
+      "subtitle": "We pick tools that reduce friction, support scale, and stay maintainable.",
+      "tooltip": "Hover to explore integrations and tooling."
+    },
+    "portfolio": {
+      "title": "Case studies that move metrics",
+      "ctaLabel": "View case study",
+      "detailImpactLabel": "Impact",
+      "detailStackLabel": "Stack",
+      "filterAllLabel": "All"
+    },
+    "blog": {
+      "title": "Latest updates",
+      "viewAllLabel": "View all",
+      "readLabel": "Read article"
+    },
+    "contact": {
+      "title": "Let us build with you",
+      "subtitle": "Tell us about your next release or the system you need to modernize. We will respond within one business day.",
+      "emailLabel": "Direct line",
+      "email": "hello@codematrix.dev",
+      "submitLabel": "Send request",
+      "placeholders": {
+        "name": "Name",
+        "email": "Email",
+        "company": "Company",
+        "message": "Project details",
+        "budget": "Estimated budget"
+      },
+      "messages": {
+        "success": "We will reach out soon.",
+        "error": "Unable to send your request. Please try again.",
+        "sending": "Sending..."
+      }
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "trustLine": "Crafted by humans at Code Matrix",
+  "socials": [
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/code-matrix" },
+    { "label": "GitHub", "href": "https://github.com/codematrix" },
+    { "label": "Dribbble", "href": "https://dribbble.com/codematrix" }
+  ],
+  "seo": {
+    "title": "Code Matrix | Human-crafted digital solutions",
+    "description": "Enterprise-grade software, thoughtful UX, and scalable systems delivered by senior engineers and designers."
+  }
+}

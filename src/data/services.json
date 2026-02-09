@@ -1,0 +1,38 @@
+﻿[
+  {
+    "slug": "web-development",
+    "title": "Web Development",
+    "description": "High-performance web platforms built for growth, reliability, and speed.",
+    "icon": "Globe"
+  },
+  {
+    "slug": "software-engineering",
+    "title": "Software Engineering",
+    "description": "Scalable backends, systems architecture, and product infrastructure.",
+    "icon": "Blocks"
+  },
+  {
+    "slug": "mobile-apps",
+    "title": "Mobile Apps",
+    "description": "Native-quality mobile experiences with strong product ergonomics.",
+    "icon": "Smartphone"
+  },
+  {
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design",
+    "description": "Design systems and product UX crafted for clarity and conversion.",
+    "icon": "PenTool"
+  },
+  {
+    "slug": "api-integrations",
+    "title": "API & Integrations",
+    "description": "Secure integrations that connect your stack and unlock new workflows.",
+    "icon": "Plug"
+  },
+  {
+    "slug": "support-maintenance",
+    "title": "Support & Maintenance",
+    "description": "Long-term reliability with proactive monitoring and improvements.",
+    "icon": "ShieldCheck"
+  }
+]

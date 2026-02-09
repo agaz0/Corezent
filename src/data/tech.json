@@ -1,0 +1,62 @@
+﻿[
+  {
+    "name": "Next.js",
+    "description": "Hybrid rendering for SEO-friendly, high-performance apps.",
+    "category": "Frontend"
+  },
+  {
+    "name": "React",
+    "description": "Component architecture for fast iteration and reuse.",
+    "category": "Frontend"
+  },
+  {
+    "name": "Node.js",
+    "description": "Event-driven runtime for scalable APIs.",
+    "category": "Backend"
+  },
+  {
+    "name": "MongoDB",
+    "description": "Flexible document storage for evolving product needs.",
+    "category": "Database"
+  },
+  {
+    "name": "TypeScript",
+    "description": "Typed foundations that reduce regressions.",
+    "category": "Language"
+  },
+  {
+    "name": "Tailwind CSS",
+    "description": "Utility-first design system with pixel control.",
+    "category": "Design"
+  },
+  {
+    "name": "Framer Motion",
+    "description": "Subtle animation that supports the narrative.",
+    "category": "Design"
+  },
+  {
+    "name": "AWS",
+    "description": "Reliable cloud infrastructure and CI/CD.",
+    "category": "Cloud"
+  },
+  {
+    "name": "Vercel",
+    "description": "Edge-first deployments with near-zero ops.",
+    "category": "Cloud"
+  },
+  {
+    "name": "Postman",
+    "description": "API design and validation workflows.",
+    "category": "Tooling"
+  },
+  {
+    "name": "Figma",
+    "description": "Collaborative product design and prototyping.",
+    "category": "Design"
+  },
+  {
+    "name": "Sentry",
+    "description": "Production observability and error tracking.",
+    "category": "Reliability"
+  }
+]
