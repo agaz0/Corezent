@@ -1,5 +1,5 @@
 ﻿{
-  "name": "Code Matrix",
+  "name": "Corezent",
   "tagline": "Human-crafted digital solutions for modern businesses.",
   "nav": [
     { "label": "About", "href": "#about" },
@@ -10,7 +10,7 @@
   ],
   "hero": {
     "badge": "Human-led development",
-    "headline": "Code Matrix — Human-crafted digital solutions for modern businesses.",
+    "headline": "Corezent — Human-crafted digital solutions for modern businesses.",
     "subheadline": "We build resilient platforms, calm design systems, and software teams that feel like an extension of yours.",
     "primaryCta": { "label": "Start a project", "href": "#contact" },
     "secondaryCta": { "label": "View work", "href": "#portfolio" },
@@ -21,8 +21,8 @@
     ]
   },
   "about": {
-    "title": "About Code Matrix",
-    "description": "At Code Matrix, we believe technology should empower businesses to operate smarter, faster, and more efficiently. Our team of skilled professionals combines deep technical knowledge with strategic insight to deliver tailored solutions that align with each client’s goals. We focus on creating secure, future-ready digital ecosystems that enhance productivity, streamline operations, and unlock new opportunities in an increasingly digital world.",
+    "title": "About Corezent",
+    "description": "At Corezent, we believe technology should empower businesses to operate smarter, faster, and more efficiently. Our team of skilled professionals combines deep technical knowledge with strategic insight to deliver tailored solutions that align with each client’s goals. We focus on creating secure, future-ready digital ecosystems that enhance productivity, streamline operations, and unlock new opportunities in an increasingly digital world.",
     "highlights": [
       "Human-led delivery pods with clear accountability",
       "Design-to-development handoff with no fidelity loss",
@@ -30,7 +30,7 @@
     ]
   },
   "whyChoose": {
-    "title": "Why choose Code Matrix",
+    "title": "Why choose Corezent",
     "description": "We run small, expert teams that stay close to the business. No handoffs, no guesswork, just aligned execution.",
     "points": [
       "Client-focused and solution-driven approach",
@@ -48,7 +48,7 @@
       "portfolio": "Portfolio",
       "insights": "Insights",
       "contact": "Contact",
-      "why": "Why Code Matrix"
+      "why": "Why Corezent"
     },
     "services": {
       "title": "Engineering that scales",
@@ -75,7 +75,7 @@
       "title": "Let us build with you",
       "subtitle": "Tell us about your next release or the system you need to modernize. We will respond within one business day.",
       "emailLabel": "Direct line",
-      "email": "hello@codematrix.dev",
+      "email": "hello@corezent.com",
       "submitLabel": "Send request",
       "placeholders": {
         "name": "Name",
@@ -94,14 +94,14 @@
   "footer": {
     "rights": "All rights reserved."
   },
-  "trustLine": "Crafted by humans at Code Matrix",
+  "trustLine": "Crafted by humans at Corezent",
   "socials": [
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/code-matrix" },
-    { "label": "GitHub", "href": "https://github.com/codematrix" },
-    { "label": "Dribbble", "href": "https://dribbble.com/codematrix" }
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/corezent" },
+    { "label": "GitHub", "href": "https://github.com/corezent" },
+    { "label": "Dribbble", "href": "https://dribbble.com/corezent" }
   ],
   "seo": {
-    "title": "Code Matrix | Human-crafted digital solutions",
+    "title": "Corezent | Human-crafted digital solutions",
     "description": "Enterprise-grade software, thoughtful UX, and scalable systems delivered by senior engineers and designers."
   }
 }

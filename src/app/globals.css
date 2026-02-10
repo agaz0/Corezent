@@ -1,40 +1,57 @@
 @import "tailwindcss";
 
+/* =========================
+   BRAND TOKENS
+========================= */
 :root {
-  --cm-bg: 248 250 252;
-  --cm-fg: 15 23 42;
-  --cm-muted: 100 116 139;
+  /* White 60% */
+  --cm-bg: 255 255 255;
   --cm-card: 255 255 255;
-  --cm-border: 226 232 240;
-  --cm-accent: 59 130 246;
-  --cm-accent-2: 14 165 233;
+
+  /* Black 30% */
+  --cm-fg: 0 0 0;
+  --cm-muted: 75 85 99;
+  --cm-border: 229 231 235;
+
+  /* Orange 10% */
+  --cm-accent: 255 106 0;
+  --cm-accent-2: 255 140 0;
 }
 
 .dark {
-  --cm-bg: 2 6 23;
-  --cm-fg: 226 232 240;
-  --cm-muted: 148 163 184;
-  --cm-card: 15 23 42;
-  --cm-border: 30 41 59;
-  --cm-accent: 59 130 246;
-  --cm-accent-2: 16 185 129;
+  --cm-bg: 10 10 10;
+  --cm-fg: 255 255 255;
+  --cm-muted: 156 163 175;
+  --cm-card: 20 20 20;
+  --cm-border: 55 65 81;
+
+  --cm-accent: 255 106 0;
+  --cm-accent-2: 255 140 0;
 }
 
-* {
-  border-color: rgb(var(--cm-border));
+/* =========================
+   BASE
+========================= */
+@layer base {
+  * {
+    border-color: rgb(var(--cm-border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: rgb(var(--cm-bg));
+    color: rgb(var(--cm-fg));
+    font-family: var(--font-inter), system-ui, sans-serif;
+    min-height: 100vh;
+  }
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: rgb(var(--cm-bg));
-  color: rgb(var(--cm-fg));
-  font-family: var(--font-inter), system-ui, sans-serif;
-  min-height: 100vh;
-}
-
+/* =========================
+   COMPONENT TOKENS
+========================= */
 @layer components {
   .cm-container {
     @apply mx-auto w-full max-w-6xl px-6;
@@ -57,18 +74,16 @@ body {
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
   }
 
-.ripple-btn {
-  @apply relative overflow-hidden rounded-full px-6 py-3 font-medium text-white transition;
-}
+  .ripple-btn {
+    @apply relative overflow-hidden rounded-full px-6 py-3 font-medium text-white transition;
+    background: rgb(var(--cm-accent));
+  }
 
-.ripple-btn span {
-  @apply pointer-events-none absolute inset-0 z-0 scale-0 rounded-full bg-white/20 transition duration-500;
-}
+  .ripple-btn span {
+    @apply pointer-events-none absolute inset-0 z-0 scale-0 rounded-full bg-white/20 transition duration-500;
+  }
 
-.ripple-btn:hover span {
-  @apply scale-150;
-}
-
-
-  
+  .ripple-btn:hover span {
+    @apply scale-150;
+  }
 }

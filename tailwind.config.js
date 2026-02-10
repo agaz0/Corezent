@@ -18,13 +18,15 @@ module.exports = {
         'cm-accent-2': 'rgb(var(--cm-accent-2) / <alpha-value>)',
       },
       boxShadow: {
-        'soft': '0 8px 32px rgba(0, 0, 0, 0.1)',
-        'glow': '0 8px 16px rgba(59, 130, 246, 0.3)',
-      },
-      backgroundImage: {
-        'hero-gradient': 'radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.15), transparent 50%)',
-        'light-gradient': 'radial-gradient(circle at 50% 100%, rgba(59, 130, 246, 0.1), transparent 50%)',
-      }
+  soft: '0 8px 32px rgba(0,0,0,0.1)',
+  glow: '0 8px 16px rgb(var(--cm-accent) / 0.35)',
+},
+backgroundImage: {
+  'hero-light':
+    'radial-gradient(circle at 50% 0%, rgb(var(--cm-accent) / 0.12), transparent 60%)',
+  'hero-dark':
+    'radial-gradient(circle at 50% 0%, rgb(var(--cm-accent) / 0.18), transparent 60%)',
+}
     }
   },
   plugins: []
